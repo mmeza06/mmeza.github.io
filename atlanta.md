@@ -8,7 +8,8 @@ Historical Redlining and Present-Day Conditions in Atlanta
 
 **Completed:** October 2026
 ![Historical redlining areas in Atlanta, Georgia](images/Enrich_Redlining.png)
-Map showing historical redlining areas in Atlanta, Georgia Question: How do historical redlining patterns in Atlanta compare with present-day social and economic conditions?
+Map showing historical redlining areas in Atlanta, Georgia 
+Question: How do historical redlining patterns in Atlanta compare with present-day social and economic conditions?
 
 Data: I used the Mapping Inequality Redlining Areas dataset from ArcGIS Living Atlas, based on Home Owners Loan Corporation maps created between 1935 and 1940. I also worked with modern American Community Survey and Esri demographic and housing variables.
 
