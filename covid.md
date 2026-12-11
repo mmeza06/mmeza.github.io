@@ -12,3 +12,11 @@ Method: I added the COVID-19 ZCTA data into ArcGIS Pro and explored the attribut
 A design choice I made and why: I chose to map case rates instead of raw case counts because ZIP code areas have different population sizes. An area with more residents could have more total cases without necessarily having a higher rate. I also used a light to dark color scheme so the areas with higher rates would stand out and be easier to compare.
 
 A limitation of this map: The map shows where case rates were higher or lower, but it cannot explain exactly why those differences occurred. It also groups information by ZIP code area, so it does not represent the experience or risk of any individual.
+
+## What I Would Do Differently
+
+If I were to redo this project, I would include more recent COVID-19 data to see how patterns changed over time. I would also compare infection rates with population density and access to healthcare to better understand why certain neighborhoods were more affected than others.
+
+---
+
+[Back to All Projects](index.html)
