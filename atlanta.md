@@ -1,1 +1,10 @@
-# Historical Redlining in Atlanta
+Historical Redlining and Present-Day Conditions in Atlanta
+Map showing historical redlining areas in Atlanta, Georgia Question: How do historical redlining patterns in Atlanta compare with present-day social and economic conditions?
+
+Data: I used the Mapping Inequality Redlining Areas dataset from ArcGIS Living Atlas, based on Home Owners Loan Corporation maps created between 1935 and 1940. I also worked with modern American Community Survey and Esri demographic and housing variables.
+
+Method: I used ArcGIS Pro to isolate the historical redlining areas in Atlanta and worked with enriched data containing modern demographic and housing information. I explored variables related to poverty, internet access, and housing conditions. I also used scatter plot, a correlation matrix, and boxplots to look for relationships between historical neighborhood grades and current conditions.
+
+A design choice I made and why: I kept the historical HOLC grades visually distinct so it would be easier to recognize how different neighborhoods were classified. The grades ranged from A, considered the best, to D, considered hazardous. Keeping those categories clear helps readers understand the historical geographic pattern and compare different parts of Atlanta.
+
+A limitation of this map: Although the data can show relationships between historical redlining and present-day conditions, it cannot prove that redlining alone caused those differences. Other economic and social changes could have affected these neighborhoods over time. The historical boundaries also do not necessarily represent how neighborhoods are organized today.
