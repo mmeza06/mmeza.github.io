@@ -5,12 +5,11 @@
 COVID-19 Case Rates in New York City
 **Tools:** ArcGIS Pro
 
-**Completed:** [October 2026]
+**Completed:** October 2026
 ![COVID-19 case rates across New York City](images/Lab2_png..png)
 COVID-19 case rates across New York City
 
-*Interactive version, live as of October 2026:(https://rccgis24.maps.arcgis.com/apps/instant/basic/index.html?appid=2cd4771177494b97ab199ba959e75749) ]
-
+[View Interactive COVID-19 Map](https://rccgis24.maps.arcgis.com/apps/instant/basic/index.html?appid=2cd4771177494b97ab199ba959e75749)
 Question: How did COVID-19 case rates vary across different ZIP Code Tabulation Areas in New York City, and what patterns become visible when rates are mapped instead of only raw case counts?
 
 Data: I used COVID-19 data published by the New York City Department of Health and Mental Hygiene for 2020 along with ZIP Code Tabulation Area geographic data from U.S. Census Bureau.
