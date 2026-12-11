@@ -8,7 +8,7 @@
 **Tools:** ArcGIS Online, ArcGIS Dashboards
 
 **Completed:** December 2026
-
+![Wildfire Dashboard showing active fires across the United States](images/wildfire_dashboard.png)
 ## The Question
 
 How can GIS help us monitor active wildfires and better understand their locations, sizes, and potential impacts?
