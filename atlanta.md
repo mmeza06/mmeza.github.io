@@ -3,6 +3,7 @@
 ---
 
 Historical Redlining and Present-Day Conditions in Atlanta
+
 **Tools:** ArcGIS Pro
 
 **Completed:** October 2026
