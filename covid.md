@@ -1,3 +1,7 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [COVID-19](covid.html) | [Redlining](atlanta.html) | [Wildfire](wildfire.html) | [Flood Risk](flood.html)
+
+---
+
 COVID-19 Case Rates in New York City
 **Tools:** ArcGIS Pro
 
