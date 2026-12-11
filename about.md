@@ -1,4 +1,9 @@
-# About Me
+
+[Home](index.html) | [About](about.html) | [Resume](resume.html) | [COVID-19](covid.html) | [Redlining](atlanta.html) | [Wildfire](wildfire.html) | [Flood Risk](flood.html)
+
+---
+  
+  # About Me
 
 Hi! My name is Maria Esther Meza, and I am a college student studying Crime Intelligence and Analysis. I am interested in learning how technology and data can help us better understand communities, crime patterns, and public safety. One of my goals is to build a career where I can use research and analytical skills to help make a positive difference.
 
