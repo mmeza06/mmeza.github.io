@@ -1,6 +1,8 @@
 
 # Maria Meza
 
+[Download My Resume (PDF)](maria-meza-resume.pdf)
+
 Moreno Valley, California
 
 ## Professional Summary
