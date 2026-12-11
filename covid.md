@@ -1,4 +1,7 @@
 COVID-19 Case Rates in New York City
+**Tools:** ArcGIS Pro
+
+**Completed:** [October 2026]
 COVID-19 case rates across New York City
 
 *Interactive version, live as of October 2026:(https://rccgis24.maps.arcgis.com/apps/instant/basic/index.html?appid=2cd4771177494b97ab199ba959e75749) ]
