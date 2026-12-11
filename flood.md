@@ -8,7 +8,7 @@
 **Tools:** ArcGIS Online
 
 **Completed:** December 2026
-
+![Map showing pharmacy accessibility during the 2023 Vermont flooding](images/vermont_flood.png)
 ## The Question
 
 How did the July 2023 flooding in Vermont affect people's ability to reach pharmacies?
